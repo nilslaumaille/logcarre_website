@@ -1,0 +1,28 @@
+<svg viewBox="0 0 640 560" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+  <g class="net-dot">
+    {{ range $x := slice 40 120 200 280 360 440 520 600 }}
+      <circle cx="{{ $x }}" cy="40" r="3"></circle>
+      <circle cx="{{ $x }}" cy="520" r="3"></circle>
+    {{ end }}
+  </g>
+  <g class="net-line" stroke-width="2">
+    <path d="M200 120 H440 V360 H200 Z"></path>
+    <path d="M440 360 L560 460"></path>
+    <path d="M200 360 L120 460"></path>
+    <path d="M440 120 L560 80"></path>
+  </g>
+  <path class="net-line-accent" d="M200 120 H440 V360" stroke-width="3"></path>
+  <g class="net-node">
+    <circle cx="200" cy="120" r="14"></circle>
+    <circle cx="440" cy="120" r="14"></circle>
+    <circle cx="200" cy="360" r="14"></circle>
+    <circle cx="560" cy="80" r="8"></circle>
+    <circle cx="120" cy="460" r="8"></circle>
+  </g>
+  <g class="net-node-accent">
+    <circle cx="440" cy="360" r="18"></circle>
+    <circle cx="560" cy="460" r="8"></circle>
+  </g>
+  <circle class="net-pulse" cx="440" cy="360" r="38" stroke-width="2"></circle>
+  <circle class="net-pulse net-pulse-2" cx="440" cy="360" r="60" stroke-width="1"></circle>
+</svg>

@@ -1,0 +1,66 @@
+{{- /* Feature illustration built on the logo's square-and-nodes motif. Context: "audit" | "automation" | "security" */ -}}
+<svg class="ill" viewBox="0 0 480 400" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+  {{- if eq . "audit" }}
+    <!-- scattered files converging into one clear plan -->
+    <g class="ill-card">
+      <rect x="40" y="60" width="150" height="56" rx="10"></rect>
+      <rect x="60" y="150" width="150" height="56" rx="10"></rect>
+      <rect x="30" y="240" width="150" height="56" rx="10"></rect>
+    </g>
+    <g class="ill-muted">
+      <rect x="56" y="78" width="70" height="8" rx="4"></rect><rect x="56" y="94" width="110" height="6" rx="3"></rect>
+      <rect x="76" y="168" width="90" height="8" rx="4"></rect><rect x="76" y="184" width="100" height="6" rx="3"></rect>
+      <rect x="46" y="258" width="60" height="8" rx="4"></rect><rect x="46" y="274" width="110" height="6" rx="3"></rect>
+    </g>
+    <g class="ill-line" stroke-width="3" stroke-dasharray="6 8">
+      <path d="M190 88 C 250 88, 250 180, 300 180"></path>
+      <path d="M210 178 H 300"></path>
+      <path d="M180 268 C 250 268, 250 180, 300 180"></path>
+    </g>
+    <rect class="ill-panel" x="300" y="100" width="150" height="200" rx="16"></rect>
+    <g class="ill-accent"><circle cx="328" cy="140" r="9"></circle><circle cx="328" cy="190" r="9"></circle></g>
+    <circle class="ill-node" cx="328" cy="240" r="9"></circle>
+    <g class="ill-strong">
+      <rect x="348" y="134" width="80" height="12" rx="6"></rect>
+      <rect x="348" y="184" width="64" height="12" rx="6"></rect>
+      <rect x="348" y="234" width="72" height="12" rx="6"></rect>
+    </g>
+  {{- else if eq . "automation" }}
+    <!-- a loop of connected steps -->
+    <g class="ill-line" stroke-width="4">
+      <path d="M120 120 H360 V280 H120 Z"></path>
+    </g>
+    <path class="ill-line-accent" d="M120 120 H360 V280" stroke-width="4"></path>
+    <g class="ill-node">
+      <circle cx="120" cy="120" r="22"></circle>
+      <circle cx="360" cy="120" r="22"></circle>
+      <circle cx="120" cy="280" r="22"></circle>
+    </g>
+    <circle class="ill-accent" cx="360" cy="280" r="26"></circle>
+    <circle class="ill-pulse" cx="360" cy="280" r="46" stroke-width="2"></circle>
+    <g class="ill-card">
+      <rect x="170" y="168" width="140" height="64" rx="12"></rect>
+    </g>
+    <g class="ill-strong"><rect x="188" y="186" width="70" height="10" rx="5"></rect></g>
+    <g class="ill-muted"><rect x="188" y="206" width="104" height="8" rx="4"></rect></g>
+    <g class="ill-strong-stroke" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M352 280 l6 6 l12 -12"></path>
+    </g>
+  {{- else }}
+    <!-- centralized, protected data -->
+    <g class="ill-line" stroke-width="3">
+      <path d="M240 200 L90 90"></path><path d="M240 200 L390 90"></path>
+      <path d="M240 200 L90 310"></path><path d="M240 200 L390 310"></path>
+    </g>
+    <g class="ill-node">
+      <circle cx="90" cy="90" r="16"></circle><circle cx="390" cy="90" r="16"></circle>
+      <circle cx="90" cy="310" r="16"></circle>
+    </g>
+    <circle class="ill-accent" cx="390" cy="310" r="16"></circle>
+    <rect class="ill-panel" x="180" y="140" width="120" height="120" rx="24"></rect>
+    <g class="ill-accent-stroke" stroke-width="8" stroke-linecap="round">
+      <rect x="216" y="196" width="48" height="40" rx="8"></rect>
+      <path d="M226 196 v-12 a14 14 0 0 1 28 0 v12"></path>
+    </g>
+  {{- end }}
+</svg>

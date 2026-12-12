@@ -1,0 +1,10 @@
+{{- /* Small line icon for a service. Context: "audit" | "automation" | "security" */ -}}
+<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+  {{- if eq . "audit" }}
+    <circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path>
+  {{- else if eq . "automation" }}
+    <path d="M4 12a8 8 0 0 1 14-5l2 2M20 12a8 8 0 0 1-14 5l-2-2"></path><path d="M20 4v5h-5M4 20v-5h5"></path>
+  {{- else }}
+    <rect x="5" y="10" width="14" height="10" rx="2"></rect><path d="M8 10V7a4 4 0 0 1 8 0v3"></path>
+  {{- end }}
+</svg>

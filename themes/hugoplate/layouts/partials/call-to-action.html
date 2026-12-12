@@ -1,29 +1,31 @@
 <!-- Call to actions -->
 {{ with site.GetPage "sections/call-to-action" }}
   {{ if .Params.enable }}
-    <section class="mb-28">
+    <section class="section-sm">
       <div class="container">
-        <div
-          class="bg-light dark:bg-darkmode-light rounded-xl px-4 py-16 xl:p-20">
-          <div class="row items-center justify-between">
-            <div class="md:col-5 lg:col-4 mb-10 md:order-2 md:mb-0">
-              {{ partial "image" (dict "Src" .image "Alt" "call to action" "Class" "w-full") }}
-            </div>
-            <div class="md:col-7 md:order-1">
-              <h2 class="mb-2">
-                {{ .Title | markdownify }}
-              </h2>
-              <p class="mb-6">
-                {{ .Params.description | markdownify }}
-              </p>
-              {{ with .Params.button }}
-                {{ if .enable }}
-                  <a class="btn btn-primary" href="{{ .link | absURL }}">
-                    {{ .label }}
-                  </a>
-                {{ end }}
+        <div class="cta-band">
+          <div class="cta-motif" aria-hidden="true">
+            <svg viewBox="0 0 100 100" fill="none" focusable="false">
+              <rect class="net-line" x="20" y="20" width="60" height="60" stroke-width="4"></rect>
+              <g class="net-node"><circle cx="20" cy="20" r="9"></circle><circle cx="80" cy="20" r="9"></circle><circle cx="20" cy="80" r="9"></circle></g>
+              <circle class="net-node-accent" cx="80" cy="80" r="9"></circle>
+            </svg>
+          </div>
+          <div class="relative max-w-2xl">
+            <h2 class="mb-4 text-white">
+              {{ .Title | markdownify }}
+            </h2>
+            <p class="mb-8 text-lg">
+              {{ .Params.description | markdownify }}
+            </p>
+            {{ with .Params.button }}
+              {{ if .enable }}
+                <a class="btn btn-accent" href="{{ .link | absURL }}">
+                  {{ .label }}
+                  <i class="fa fa-arrow-right pl-2" aria-hidden="true"></i>
+                </a>
               {{ end }}
-            </div>
+            {{ end }}
           </div>
         </div>
       </div>
