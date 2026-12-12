@@ -70,6 +70,17 @@
             </div>
           {{ end }}
         </div>
+        {{ with .principle }}
+          <div class="principle mx-auto mt-12 max-w-3xl text-center">
+            <p class="principle-text">{{ . | markdownify }}</p>
+            {{ with $.Params.services.approach_link }}
+              <a class="principle-link" href="{{ .link | absURL }}">
+                {{ .label }}
+                <i class="fa fa-arrow-right pl-2" aria-hidden="true"></i>
+              </a>
+            {{ end }}
+          </div>
+        {{ end }}
       </div>
     </section>
   {{ end }}

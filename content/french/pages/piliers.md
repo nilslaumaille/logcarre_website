@@ -17,25 +17,13 @@ La tentation est souvent d'automatiser un processus existant. Mais si ce process
 
 Avant toute chose, je commence par comprendre comment vous travaillez réellement : quels outils, quels fichiers, quels allers-retours entre les personnes. Puis on allège. Ce qui est inutile disparaît. Ce qui reste devient clair.
 
-**Concrètement :**
-- Audit de vos outils et processus actuels
-- Identification des redondances, des angles morts, des points de friction
-- Réorganisation logique des données et des flux
-- Plan d'action priorisé selon l'impact et l'urgence
-
 ---
 
 ## 2. Automatiser ce qui ne nécessite pas d'humain
 
 Une fois la base clarifiée, certaines tâches n'ont pas besoin d'être faites à la main : relances, saisies répétitives, synchronisations entre outils, génération de rapports. Ces tâches consomment du temps et génèrent des erreurs.
 
-Je mets en place des automatisations fiables avec des outils no-code ou low-code — Make, Power Automate, Zapier, n8n selon les cas. Des solutions que vos équipes peuvent comprendre et maintenir sans dépendre d'un développeur.
-
-**Concrètement :**
-- Automatisation des tâches répétitives à faible valeur ajoutée
-- Synchronisation en temps réel entre vos applications
-- Notifications, rappels et validations automatiques
-- Réduction des erreurs de saisie et de transfert
+Je mets en place des automatisations fiables avec des outils no-code ou low-code : Power Automate, Make, n8n ou Zapier selon les cas. Des solutions que vos équipes peuvent comprendre et maintenir sans dépendre d'un développeur.
 
 ---
 
@@ -44,12 +32,6 @@ Je mets en place des automatisations fiables avec des outils no-code ou low-code
 Dans beaucoup de PME, la même information existe en plusieurs endroits : un fichier Excel, une fiche dans le CRM, un tableau sur le drive. Chacun travaille avec sa version. Les décisions se prennent sur des données qui ne sont plus à jour.
 
 Je connecte vos outils entre eux pour que l'information circule sans friction — et que tout le monde parte du même point de départ.
-
-**Concrètement :**
-- Intégration entre vos applications existantes (SharePoint, Airtable, Google Workspace, etc.)
-- Centralisation des données sans doublon
-- Droits d'accès adaptés par rôle et par équipe
-- Une seule source fiable pour l'ensemble de votre organisation
 
 ---
 
@@ -63,7 +45,7 @@ Je m'assure que chaque solution déployée soit comprise, adoptée et maîtrisé
 - Formation pratique adaptée au niveau de chaque équipe
 - Documentation claire et réutilisable (guides, vidéos courtes, procédures)
 - Accompagnement progressif pendant la transition
-- Autonomie complète de vos équipes à l'issue de la mission
+- Des équipes autonomes sur les outils mis en place à l'issue de la mission
 
 ---
 
@@ -71,13 +53,13 @@ Je m'assure que chaque solution déployée soit comprise, adoptée et maîtrisé
 
 Certains outils sont puissants mais coûteux à quitter : coûts de migration élevés, données difficiles à récupérer, dépendance à un éditeur. Ce type de choix peut sembler anodin au départ et devenir contraignant quelques années plus tard.
 
-Je privilégie des solutions ouvertes, évolutives et dont vous restez maîtres — pour que votre organisation puisse grandir et s'adapter sans repartir de zéro.
+Les outils que j'utilise souvent (Power Automate, Airtable…) sont des produits d'éditeurs : je ne prétends pas le contraire. Je privilégie donc des outils dont vous pouvez exporter les données, et des options auto-hébergeables comme n8n quand c'est pertinent, pour que votre organisation puisse évoluer sans repartir de zéro.
 
 **Concrètement :**
 - Sélection d'outils selon leur pérennité et leur interopérabilité
-- Pas de dépendance à un prestataire unique
-- Données exportables et portables
-- Coûts prévisibles et maîtrisés dans le temps
+- Données exportables, dans des formats standards
+- Pas de dépendance à un prestataire unique, moi compris
+- Coûts d'abonnement connus et expliqués avant de choisir
 
 ---
 

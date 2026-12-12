@@ -1,12 +1,15 @@
 ---
 title: "À propos"
 meta_title: "À propos — Logcarré"
-description: "Vingt ans dans l'industrie du logiciel, auprès de Valeo, Alstom, General Electric. Aujourd'hui j'aide les PME à tirer le même parti de leurs outils numériques — sans les ressources d'un grand groupe."
-image: "/images/avatar.png"
+description: "Nils Laumaillé : vingt ans dans le logiciel industriel chez Valeo, Autoliv, General Electric et Alstom. Aujourd'hui j'aide les PME à tirer le même parti de leurs outils numériques, sans les ressources d'un grand groupe."
 draft: false
 ---
 
-Pendant plus de vingt ans, j'ai travaillé dans l'industrie du logiciel auprès de grands groupes — Valeo, Autoliv, General Electric, Alstom. Des organisations avec des équipes IT dédiées, des processus structurés, des outils qui s'interconnectent et des données centralisées.
+Je suis Nils Laumaillé. Pendant plus de vingt ans, j'ai travaillé dans le logiciel industriel, chez Valeo, Autoliv, General Electric et Alstom. J'y ai été développeur bas niveau sur des produits temps réel et embarqués, ingénieur qualité, responsable méthodes logiciel, responsable qualité, responsable qualité logiciel dans le transport électrique, responsable R&D, puis product owner.
+
+Des organisations avec des équipes IT dédiées, des processus structurés, des outils qui s'interconnectent et des données centralisées. Une bonne partie de mon travail consistait justement à structurer ces processus, à les documenter et à les faire adopter par les équipes.
+
+Je développe aussi Teampass, un gestionnaire de mots de passe collaboratif open source : la gestion des accès et la protection des données font partie de mon quotidien.
 
 Ce que j'ai observé dans le même temps : les PME font face aux mêmes défis opérationnels, avec des moyens radicalement différents. Pas d'équipe IT interne, pas de budget pour des projets informatiques lourds, et souvent des années de fichiers Excel empilés qui ont fini par devenir le système de gestion de fait.
 
@@ -18,7 +21,7 @@ C'est de ce constat qu'est né Logcarré.
 
 J'interviens comme consultant externe auprès de dirigeants de PME qui sentent que leurs outils les freinent, mais ne savent pas par où commencer pour changer ça — sans prendre de risque, sans tout reconstruire, et sans dépenser des sommes disproportionnées.
 
-Mon travail commence toujours par comprendre comment vous travaillez réellement. Pas ce que disent vos procédures, mais ce que font vraiment vos équipes au quotidien : quels fichiers, quels outils, quels allers-retours, quelles informations se perdent ou se doublonnent.
+Mon travail commence toujours par comprendre comment vous travaillez réellement. Pas ce que disent vos procédures, mais ce que font vraiment vos équipes au quotidien : quels fichiers, quels outils, quels allers-retours, quelles informations se perdent ou sont saisies en double.
 
 Ensuite, on construit ensemble une solution adaptée à votre taille et à vos contraintes — avec des outils no-code et low-code qui ne nécessitent ni développeur ni budget SI conséquent.
 
@@ -38,8 +41,10 @@ C'est le lien que j'essaie d'être.
 
 Je n'arrive pas avec une solution préconçue. Chaque PME a son histoire, ses contraintes, ses équipes et ses habitudes. Ce qui fonctionne pour l'une ne convient pas forcément à l'autre.
 
-Le premier échange est toujours gratuit et sans engagement. Son objectif est simple : comprendre votre situation et vous dire honnêtement si j'ai une valeur à apporter. Si ce n'est pas le cas, je vous le dis aussi — et si je connais quelqu'un mieux placé que moi pour vous aider, je vous l'indique.
+Le premier échange sert à comprendre votre situation et à vous dire honnêtement si je peux vous aider. Si ce n'est pas le cas, je vous le dis, et si je connais quelqu'un de mieux placé que moi, je vous l'indique.
 
-Si nous décidons de travailler ensemble, je m'engage sur un résultat clair, avec un calendrier précis et des livrables définis à l'avance.
+Si nous décidons de travailler ensemble, je m'engage sur un résultat clair, avec un calendrier précis et des livrables définis à l'avance. Une mission dure en général de 1 à 20 jours, selon le besoin.
+
+J'interviens sur place dans l'Hérault, et en visio partout ailleurs. Vous avez un seul interlocuteur, du premier échange à la fin de la mission : moi.
 
 [Prenons rendez-vous](/fr/contact)

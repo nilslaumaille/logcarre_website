@@ -1,12 +1,15 @@
 ---
 title: "About"
 meta_title: "About — Logcarré"
-description: "Twenty years in the software industry, with Valeo, Alstom, General Electric. Today I help small and mid-sized companies get the same value out of their digital tools — without the resources of a large group."
-image: "/images/avatar.png"
+description: "Nils Laumaillé: twenty years in industrial software at Valeo, Autoliv, General Electric and Alstom. Today I help small and mid-sized companies get the same value out of their digital tools, without the resources of a large group."
 draft: false
 ---
 
-For more than twenty years, I worked in the software industry alongside large groups — Valeo, Autoliv, General Electric, Alstom. Organizations with dedicated IT teams, structured processes, tools that interconnect and centralized data.
+I am Nils Laumaillé. For more than twenty years, I worked in industrial software, at Valeo, Autoliv, General Electric and Alstom. I was a low-level developer on real-time and embedded products, quality engineer, software methods manager, quality manager, software quality manager in electric transport, R&D manager, and then product owner.
+
+Organizations with dedicated IT teams, structured processes, tools that interconnect and centralized data. A large part of my work was precisely to structure those processes, document them and get teams to adopt them.
+
+I also develop Teampass, an open source collaborative password manager: access management and data protection are part of my daily work.
 
 What I observed at the same time: small and mid-sized companies face the same operational challenges, with radically different means. No in-house IT team, no budget for heavy IT projects, and often years of stacked Excel files that ended up becoming the de facto management system.
 
@@ -38,8 +41,10 @@ That is the link I try to be.
 
 I do not show up with a ready-made solution. Every company has its own history, its own constraints, its own teams and habits. What works for one does not necessarily suit another.
 
-The first conversation is always free and without commitment. Its purpose is simple: understand your situation and tell you honestly whether I have value to bring. If I do not, I will say so too — and if I know someone better placed than me to help you, I will point you to them.
+The first conversation is for understanding your situation and telling you honestly whether I can help. If I cannot, I will say so, and if I know someone better placed than me, I will point you to them.
 
-If we decide to work together, I commit to a clear outcome, with a precise schedule and deliverables defined in advance.
+If we decide to work together, I commit to a clear outcome, with a precise schedule and deliverables defined in advance. A mission usually lasts between 1 and 20 days, depending on the need.
+
+I work on site in the Hérault area (south of France), and by video call everywhere else. You have a single point of contact, from the first conversation to the end of the mission: me.
 
 [Let's talk](/en/contact)

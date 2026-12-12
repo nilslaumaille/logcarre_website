@@ -274,3 +274,14 @@ h6 {
 .social-icons li a {
   @apply hover:bg-accent hover:text-dark rounded-lg transition;
 }
+
+/* key principle under the services overview */
+.principle {
+  @apply border-accent border-l-4 py-2 pl-6 text-left md:pl-8;
+}
+.principle-text {
+  @apply text-text-dark dark:text-darkmode-text-dark mb-3 text-lg font-medium md:text-xl;
+}
+.principle-link {
+  @apply text-accent-dark dark:text-darkmode-accent font-semibold;
+}

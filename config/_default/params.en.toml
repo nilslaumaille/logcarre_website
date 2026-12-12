@@ -11,7 +11,7 @@ logo_height = "32px"
 # if logo_webp set false, will not generate WEBP version of logo | default is true
 logo_webp = true
 # logo text will only show when logo is missing.
-logo_text = "LogCarré"
+logo_text = "Logcarré"
 # navbar fixed to top
 navbar_fixed = true
 # theme-mode
@@ -27,7 +27,7 @@ google_adsense = ""     # example: ca-pub-xxxxxxxxxxxxxxxx
 # custom script on header, example: custom_script= "<script>console.log(\"Hello World\")</script>"
 custom_script = ""
 # copyright
-copyright = "Created by LogCarré"
+copyright = "© 2026 Logcarré, Nils Laumaillé"
 
 # Preloader
 # preloader module: https://github.com/gethugothemes/hugo-modules/tree/master/components/preloader
@@ -62,8 +62,8 @@ content = "You must replace the **baseURL** in **hugo.toml** file when deploying
 # seo meta data for OpenGraph / Twitter Card
 # seo module: https://github.com/gethugothemes/hugo-modules/tree/master/seo-tools/basic-seo
 [metadata]
-keywords = ["excel", "airtable"]
-description = "Hugo & Tailwindcss Starter"
+keywords = ["SME", "Excel", "automation", "Power Automate", "Airtable", "digital tools"]
+description = "Nils Laumaillé, independent consultant. I help the heads of small and mid-sized companies replace scattered Excel files with simple, automated and secure tools."
 author = "Nils Laumaillé"
 image = "images/og-image.png"
 
