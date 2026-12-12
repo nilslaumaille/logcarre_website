@@ -2,7 +2,6 @@
 title: "À propos"
 meta_title: "À propos — Logcarré"
 description: "Nils Laumaillé : vingt ans dans le logiciel industriel chez Valeo, Autoliv, General Electric et Alstom. Aujourd'hui j'aide les PME à tirer le même parti de leurs outils numériques, sans les ressources d'un grand groupe."
-image: "/images/avatar.png"
 draft: false
 ---
 
