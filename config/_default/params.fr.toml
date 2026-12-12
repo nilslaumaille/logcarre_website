@@ -62,8 +62,8 @@ content = "You must replace the **baseURL** in **hugo.toml** file when deploying
 # seo meta data for OpenGraph / Twitter Card
 # seo module: https://github.com/gethugothemes/hugo-modules/tree/master/seo-tools/basic-seo
 [metadata]
-keywords = ["PME", "Excel", "automatisation", "Power Automate", "Airtable", "outils numériques", "Hérault"]
-description = "Nils Laumaillé, consultant indépendant. J'aide les dirigeants de PME à remplacer les fichiers Excel éparpillés par des outils simples, automatisés et sécurisés."
+keywords = ["PME", "création de site web", "Laravel", "Symfony", "automatisation", "Power Automate", "Airtable", "outils numériques", "Hérault"]
+description = "Nils Laumaillé, consultant indépendant. Je crée des sites web et j'aide les dirigeants de PME à organiser leurs données, automatiser le répétitif et sécuriser leurs outils."
 author = "Nils Laumaillé"
 image = "images/og-image.png"
 

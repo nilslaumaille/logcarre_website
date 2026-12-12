@@ -1,21 +1,21 @@
 ---
 # Banner
 banner:
-  title: "Your company data deserves better than an Excel file shared by email."
-  content: "I help the heads of small and mid-sized companies modernize their working tools — simply, without an endless IT project."
-  eyebrow: "Digital tools for SMEs · Hérault (France) and video calls"
+  title: "A clear website and working tools that hold up."
+  content: "I build websites and help the heads of small and mid-sized companies organize their data and automate repetitive work, simply and without an endless project."
+  eyebrow: "Websites and digital tools for SMEs · Hérault (France) and video calls"
   secondary_button:
     label: "See the services"
     link: "#services"
   button:
     enable: true
-    label: "Let's talk about your situation"
+    label: "Let's talk about your project"
     link: "/en/contact"
 
 # Services overview
 services:
   title: "What I do for you"
-  description: "Three practical levers, chosen to fit your situation."
+  description: "Four practical levers, chosen to fit your situation."
   principle: "If a process is badly designed, automating it just automates a problem: faster, and more often. That is why I always start by simplifying."
   approach_link:
     label: "See my approach"
@@ -23,6 +23,22 @@ services:
 
 # Features
 features:
+  - title: "A website designed, hosted and maintained by the same person"
+    short_title: "Build your website"
+    summary: "Design, development, server and maintenance, with a single point of contact."
+    illustration: "web"
+    content: "I build websites from end to end: design, development, server setup, then maintenance over time. You do not have to coordinate a designer, a developer and a hosting provider: you talk to one person, who knows every layer of the site. I work with PHP, Laravel, Filament and Symfony."
+    bulletpoints:
+      - "Custom design and development in PHP (Laravel, Filament, Symfony)"
+      - "Server installation and administration"
+      - "Maintenance and updates over the long term"
+      - "A single contact, from the brief to going live"
+      - "A site you can keep evolving as your business does"
+    button:
+      enable: true
+      label: "Talk about your website"
+      link: "/en/contact"
+
   - title: "Files that are clear, single and shared"
     short_title: "Audit your tools"
     summary: "A clear picture of what slows your team down, and a prioritized action plan."

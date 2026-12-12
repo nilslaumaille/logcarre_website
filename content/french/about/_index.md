@@ -1,7 +1,7 @@
 ---
 title: "À propos"
 meta_title: "À propos — Logcarré"
-description: "Nils Laumaillé : vingt ans dans le logiciel industriel chez Valeo, Autoliv, General Electric et Alstom. Aujourd'hui j'aide les PME à tirer le même parti de leurs outils numériques, sans les ressources d'un grand groupe."
+description: "Nils Laumaillé : vingt ans dans le logiciel industriel chez Valeo, Autoliv, General Electric et Alstom. Aujourd'hui je crée des sites web et j'aide les PME à tirer le même parti de leurs outils numériques, sans les ressources d'un grand groupe."
 draft: false
 ---
 
@@ -24,6 +24,8 @@ J'interviens comme consultant externe auprès de dirigeants de PME qui sentent q
 Mon travail commence toujours par comprendre comment vous travaillez réellement. Pas ce que disent vos procédures, mais ce que font vraiment vos équipes au quotidien : quels fichiers, quels outils, quels allers-retours, quelles informations se perdent ou sont saisies en double.
 
 Ensuite, on construit ensemble une solution adaptée à votre taille et à vos contraintes — avec des outils no-code et low-code qui ne nécessitent ni développeur ni budget SI conséquent.
+
+Je réalise aussi des sites web, du serveur à la maintenance en passant par la conception et le développement (PHP, Laravel, Filament, Symfony). Là encore, vous avez un seul interlocuteur pour l'ensemble du site.
 
 ---
 
