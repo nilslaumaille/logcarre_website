@@ -1,1 +1,276 @@
-/* Add your own custom styles here */
+/* Logcarré visual identity
+ * Colors come from data/theme.json (var(--color-*)); no raw color values here.
+ * Motif: the logo's square of nodes, with the mint node as the accent.
+ */
+
+/* ---------- base ---------- */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  letter-spacing: -0.02em;
+}
+
+::selection {
+  background: var(--color-accent-light);
+  color: var(--color-text-dark);
+}
+
+/* ---------- layout ---------- */
+.container {
+  @apply px-5 md:px-8;
+}
+
+/* ---------- buttons ---------- */
+.btn {
+  @apply rounded-xl px-6 py-3 normal-case;
+}
+
+.btn-primary {
+  @apply hover:opacity-90;
+}
+
+.btn-accent {
+  @apply border-accent bg-accent text-dark hover:opacity-90;
+}
+
+.btn-ghost-light {
+  @apply border-night-border text-white hover:border-accent hover:text-accent bg-transparent;
+}
+
+/* ---------- header ---------- */
+.header {
+  @apply border-border dark:border-darkmode-border border-b py-4;
+}
+
+.nav-link,
+.nav-dropdown-link {
+  @apply hover:text-accent-dark dark:hover:text-darkmode-accent;
+}
+
+.nav-link.active,
+.nav-dropdown-link.active {
+  @apply text-accent-dark dark:text-darkmode-accent;
+}
+
+/* ---------- hero (dark) ---------- */
+.hero {
+  @apply bg-night dark:bg-darkmode-night text-night-text relative overflow-hidden py-20 lg:py-28;
+}
+
+.hero-net {
+  @apply pointer-events-none absolute top-0 right-0 hidden h-full w-[58%] max-w-[680px] opacity-40 md:block lg:opacity-100;
+}
+
+.hero-net svg {
+  @apply h-full w-full;
+}
+
+.hero-eyebrow,
+.section-eyebrow {
+  @apply font-secondary mb-5 text-sm font-semibold tracking-[0.12em] uppercase;
+}
+
+.hero-eyebrow {
+  @apply text-accent;
+}
+
+.section-eyebrow {
+  @apply text-accent-dark dark:text-darkmode-accent;
+}
+
+.hero-title {
+  @apply mb-6 text-white lg:text-[3.25rem];
+  line-height: 1.1;
+}
+
+.hero-lead {
+  @apply mb-10 max-w-xl text-lg md:text-xl;
+}
+
+/* network drawing shared by the hero and the call-to-action band */
+.net-dot {
+  fill: var(--color-night-border);
+}
+.net-line {
+  stroke: var(--color-night-border);
+}
+.net-line-accent,
+.net-pulse {
+  stroke: var(--color-accent);
+}
+.net-node {
+  fill: var(--color-white, #fff);
+}
+.net-node-accent {
+  fill: var(--color-accent);
+}
+.net-pulse {
+  opacity: 0.4;
+  transform-origin: 440px 360px;
+  animation: net-pulse 3.2s ease-out infinite;
+}
+.net-pulse-2 {
+  opacity: 0.2;
+  animation-delay: 1.2s;
+}
+
+@keyframes net-pulse {
+  0% {
+    transform: scale(0.8);
+    opacity: 0.5;
+  }
+  100% {
+    transform: scale(1.35);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .net-pulse {
+    animation: none;
+  }
+}
+
+/* ---------- services overview ---------- */
+.service-card {
+  @apply border-border bg-body dark:border-darkmode-border dark:bg-darkmode-body flex h-full flex-col gap-3 rounded-2xl border p-8 transition;
+  @apply hover:border-accent hover:-translate-y-1 hover:shadow-[0_12px_32px_-16px_rgb(20_40_63_/_0.25)];
+}
+
+.service-card p {
+  @apply mb-0;
+}
+
+.icon-tile {
+  @apply bg-accent-light text-primary dark:bg-darkmode-accent-light dark:text-darkmode-accent mb-2 flex h-12 w-12 items-center justify-center rounded-xl;
+}
+
+.service-number {
+  @apply font-secondary text-accent-dark dark:text-darkmode-accent text-sm font-semibold;
+}
+
+/* ---------- features ---------- */
+.feature-visual {
+  @apply bg-body border-border dark:bg-darkmode-body dark:border-darkmode-border rounded-3xl border p-6 lg:p-10;
+}
+
+.check-list li {
+  @apply relative mb-4 pl-9;
+}
+
+.check-list li::before {
+  content: "";
+  @apply bg-accent-light dark:bg-darkmode-accent-light absolute top-0.5 left-0 h-6 w-6 rounded-full;
+}
+
+.check-list li::after {
+  content: "";
+  @apply border-accent-dark dark:border-darkmode-accent absolute top-[9px] left-[9px] h-[9px] w-[5px] rotate-45 border-r-2 border-b-2;
+}
+
+/* feature illustrations */
+.ill {
+  @apply h-auto w-full;
+}
+.ill-card rect,
+.ill-panel {
+  fill: var(--color-body);
+  stroke: var(--color-border);
+  stroke-width: 2;
+}
+.ill-panel {
+  fill: var(--color-light);
+}
+.ill-muted rect {
+  fill: var(--color-border);
+}
+.ill-strong rect {
+  fill: var(--color-primary);
+}
+.ill-strong-stroke {
+  stroke: var(--color-primary);
+}
+.ill-line {
+  stroke: var(--color-border);
+}
+.ill-line-accent,
+.ill-pulse {
+  stroke: var(--color-accent);
+}
+.ill-pulse {
+  opacity: 0.45;
+}
+.ill-node {
+  fill: var(--color-primary);
+}
+.ill-accent {
+  fill: var(--color-accent);
+}
+.ill-accent-stroke {
+  stroke: var(--color-accent-dark);
+}
+
+.dark .ill-card rect {
+  fill: var(--color-darkmode-light);
+  stroke: var(--color-darkmode-border);
+}
+.dark .ill-panel {
+  fill: var(--color-darkmode-light);
+  stroke: var(--color-darkmode-border);
+}
+.dark .ill-muted rect,
+.dark .ill-line {
+  fill: var(--color-darkmode-border);
+  stroke: var(--color-darkmode-border);
+}
+.dark .ill-line {
+  fill: none;
+}
+.dark .ill-strong rect,
+.dark .ill-node {
+  fill: var(--color-darkmode-text-dark);
+}
+.dark .ill-strong-stroke {
+  stroke: var(--color-darkmode-night);
+}
+.dark .ill-accent-stroke {
+  stroke: var(--color-darkmode-accent);
+}
+
+/* ---------- call to action ---------- */
+.cta-band {
+  @apply bg-night dark:bg-darkmode-night text-night-text relative overflow-hidden rounded-3xl px-8 py-14 md:px-14 xl:px-20 xl:py-20;
+}
+
+.cta-motif {
+  @apply pointer-events-none absolute right-10 bottom-10 hidden w-56 opacity-40 md:block;
+}
+
+/* ---------- page header ---------- */
+.page-header {
+  @apply bg-light dark:bg-darkmode-light relative overflow-hidden rounded-3xl px-8 py-14 text-center;
+}
+
+.page-header::after {
+  content: "";
+  @apply bg-accent absolute top-6 right-6 h-3 w-3 rounded-full;
+  box-shadow:
+    -24px 0 0 var(--color-primary),
+    0 24px 0 var(--color-primary),
+    -24px 24px 0 var(--color-primary);
+}
+
+.dark .page-header::after {
+  box-shadow:
+    -24px 0 0 var(--color-darkmode-text-dark),
+    0 24px 0 var(--color-darkmode-text-dark),
+    -24px 24px 0 var(--color-darkmode-text-dark);
+}
+
+/* ---------- footer ---------- */
+.social-icons li a {
+  @apply hover:bg-accent hover:text-dark rounded-lg transition;
+}
