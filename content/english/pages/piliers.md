@@ -17,25 +17,13 @@ The temptation is usually to automate an existing process. But if that process i
 
 Before anything else, I start by understanding how you actually work: which tools, which files, which back-and-forth between people. Then we strip things down. What is useless disappears. What remains becomes clear.
 
-**In practice:**
-- Audit of your current tools and processes
-- Identification of redundancies, blind spots and friction points
-- Logical reorganization of your data and your flows
-- Prioritized action plan, based on impact and urgency
-
 ---
 
 ## 2. Automate what does not need a human
 
 Once the foundations are clear, some tasks no longer need to be done by hand: follow-ups, repetitive data entry, synchronization between tools, report generation. These tasks eat up time and generate errors.
 
-I set up reliable automations with no-code or low-code tools — Make, Power Automate, Zapier, n8n depending on the case. Solutions your teams can understand and maintain without depending on a developer.
-
-**In practice:**
-- Automation of repetitive, low-value tasks
-- Real-time synchronization between your applications
-- Automatic notifications, reminders and approvals
-- Fewer data-entry and transfer errors
+I set up reliable automations with no-code or low-code tools : Power Automate, Make, n8n or Zapier depending on the case. Solutions your teams can understand and maintain without depending on a developer.
 
 ---
 
@@ -44,12 +32,6 @@ I set up reliable automations with no-code or low-code tools — Make, Power Aut
 In many small and mid-sized companies, the same piece of information exists in several places: an Excel file, a record in the CRM, a spreadsheet on the drive. Everyone works from their own version. Decisions get made on data that is no longer current.
 
 I connect your tools to each other so information moves without friction — and so everyone starts from the same place.
-
-**In practice:**
-- Integration between your existing applications (SharePoint, Airtable, Google Workspace, and others)
-- Centralized data, without duplicates
-- Access rights matched to each role and each team
-- One reliable source for your whole organization
 
 ---
 
@@ -63,7 +45,7 @@ I make sure every solution deployed is understood, adopted and mastered by the p
 - Hands-on training matched to each team's level
 - Clear, reusable documentation (guides, short videos, procedures)
 - Step-by-step support during the transition
-- Full autonomy for your teams once the engagement ends
+- Teams autonomous on the tools put in place once the engagement ends
 
 ---
 
@@ -71,13 +53,13 @@ I make sure every solution deployed is understood, adopted and mastered by the p
 
 Some tools are powerful but expensive to leave: high migration costs, data that is hard to get back, dependency on a single vendor. That kind of choice can look harmless at the start and become a constraint a few years later.
 
-I favor open, scalable solutions that you stay in control of — so your organization can grow and adapt without starting over.
+The tools I often use (Power Automate, Airtable…) are vendor products: I do not pretend otherwise. So I favor tools whose data you can export, and self-hostable options such as n8n when it makes sense, so your organization can evolve without starting over.
 
 **In practice:**
 - Tools selected for their longevity and their interoperability
-- No dependency on a single provider
-- Exportable, portable data
-- Predictable costs, kept under control over time
+- Exportable data, in standard formats
+- No dependency on a single provider, me included
+- Subscription costs known and explained before you choose
 
 ---
 

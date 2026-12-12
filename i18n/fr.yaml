@@ -13,7 +13,7 @@ search_navigate: pour naviguer
 search_select: pour sélectionner
 search_close: pour fermer
 contact_name_label: Votre nom
-contact_name_placeholder: John Doe
+contact_name_placeholder: Jean Dupont
 contact_email_label: Email professionnel
 contact_message_label: Votre message
 contact_message_placeholder: "Décrivez brièvement votre situation : votre secteur, la taille de votre équipe, et ce qui vous freine aujourd'hui..."
