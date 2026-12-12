@@ -1,5 +1,5 @@
 ---
-title: "Let's talk about your situation"
+title: "Let's talk about your project"
 meta_title: "Contact — Logcarré"
 description: "A first conversation, free and without commitment, to understand what is holding your organization back and see whether I can help."
 draft: false

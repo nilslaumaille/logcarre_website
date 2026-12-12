@@ -1,7 +1,7 @@
 ---
 title: "About"
 meta_title: "About — Logcarré"
-description: "Nils Laumaillé: twenty years in industrial software at Valeo, Autoliv, General Electric and Alstom. Today I help small and mid-sized companies get the same value out of their digital tools, without the resources of a large group."
+description: "Nils Laumaillé: twenty years in industrial software at Valeo, Autoliv, General Electric and Alstom. Today I build websites and help small and mid-sized companies get the same value out of their digital tools, without the resources of a large group."
 draft: false
 ---
 
@@ -24,6 +24,8 @@ I work as an external consultant with the heads of small and mid-sized companies
 My work always starts by understanding how you actually work. Not what your procedures say, but what your teams really do day to day: which files, which tools, which back-and-forth, which information gets lost or duplicated.
 
 Then, together, we build a solution suited to your size and your constraints — with no-code and low-code tools that require neither a developer nor a substantial IT budget.
+
+I also build websites, from the server to maintenance by way of design and development (PHP, Laravel, Filament, Symfony). Here too, you have a single point of contact for the whole site.
 
 ---
 

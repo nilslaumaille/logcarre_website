@@ -1,6 +1,28 @@
-{{- /* Feature illustration built on the logo's square-and-nodes motif. Context: "audit" | "automation" | "security" */ -}}
+{{- /* Feature illustration built on the logo's square-and-nodes motif. Context: "web" | "audit" | "automation" | "security" */ -}}
 <svg class="ill" viewBox="0 0 480 400" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
-  {{- if eq . "audit" }}
+  {{- if eq . "web" }}
+    <!-- a page layout built from the logo's nodes, with a server behind it -->
+    <rect class="ill-panel" x="70" y="70" width="340" height="250" rx="18"></rect>
+    <g class="ill-card">
+      <rect x="96" y="130" width="140" height="170" rx="10"></rect>
+      <rect x="252" y="130" width="132" height="76" rx="10"></rect>
+      <rect x="252" y="224" width="132" height="76" rx="10"></rect>
+    </g>
+    <g class="ill-accent"><circle cx="100" cy="100" r="7"></circle></g>
+    <g class="ill-node"><circle cx="122" cy="100" r="7"></circle><circle cx="144" cy="100" r="7"></circle></g>
+    <g class="ill-strong">
+      <rect x="112" y="150" width="90" height="12" rx="6"></rect>
+      <rect x="268" y="148" width="70" height="10" rx="5"></rect>
+    </g>
+    <g class="ill-muted">
+      <rect x="112" y="176" width="108" height="8" rx="4"></rect>
+      <rect x="112" y="194" width="96" height="8" rx="4"></rect>
+      <rect x="112" y="212" width="108" height="8" rx="4"></rect>
+      <rect x="268" y="168" width="100" height="8" rx="4"></rect>
+      <rect x="268" y="244" width="100" height="8" rx="4"></rect>
+      <rect x="268" y="262" width="76" height="8" rx="4"></rect>
+    </g>
+  {{- else if eq . "audit" }}
     <!-- scattered files converging into one clear plan -->
     <g class="ill-card">
       <rect x="40" y="60" width="150" height="56" rx="10"></rect>
